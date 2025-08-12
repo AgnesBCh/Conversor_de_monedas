@@ -4,7 +4,7 @@ public class Main {
 
     public static String seleccionarMoneda(Scanner scanner, List<String[]> currencyList, String tipo) {
         while (true) {
-            System.out.print("Ingrese parte del nombre o código de la moneda " + tipo + ": ");
+            System.out.print("Ingrese parte del nombre o código de la moneda por favor " + tipo + ": ");
             String filtro = scanner.nextLine().trim().toLowerCase();
 
             List<String[]> coincidencias = new ArrayList<>();
